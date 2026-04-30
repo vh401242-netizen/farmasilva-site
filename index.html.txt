@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmasilva</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+header {
+    background: #c40000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 28px;
+}
+
+.btn {
+    background: #c40000;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.benefits div {
+    margin: 10px 0;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* botão whatsapp */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Farmasilva</h2>
+<p>Minha família cuidando da sua</p>
+</header>
+
+<section class="hero">
+<h1>Medicamentos com entrega rápida em Belém</h1>
+<p>Peça pelo WhatsApp e receba sem sair de casa</p>
+<a class="btn" href="#">Pedir agora</a>
+</section>
+
+<section class="section benefits">
+<h2>Por que escolher a Farmasilva?</h2>
+<div>🚚 Entrega rápida</div>
+<div>💊 Produtos confiáveis</div>
+<div>💰 Preço justo</div>
+</section>
+
+<section class="section">
+<h2>Produtos populares</h2>
+<p>Dipirona • Paracetamol • Vitamina C • Antigripais</p>
+</section>
+
+<section class="section">
+<h2>O que nossos clientes dizem</h2>
+<p>"Entrega super rápida!"</p>
+<p>"Preço melhor da região"</p>
+</section>
+
+<footer>
+<p>Farmasilva © 2026</p>
+</footer>
+
+<a class="whatsapp" href="#">💬</a>
+
+</body>
+</html>
